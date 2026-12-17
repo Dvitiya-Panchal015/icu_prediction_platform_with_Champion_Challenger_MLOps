@@ -1,0 +1,9 @@
+monitor:
+  data_quality: true
+  feature_drift: true
+  prediction_drift: true
+  delayed_label_performance: true
+  calibration: true
+  api_latency: true
+  api_errors: true
+drift_is_not_performance_failure: true

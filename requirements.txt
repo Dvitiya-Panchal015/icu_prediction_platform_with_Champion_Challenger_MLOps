@@ -1,0 +1,40 @@
+
+# Data processing
+pandas
+numpy
+scipy
+
+# Data visualization
+matplotlib
+seaborn
+
+# Machine Learning
+scikit-learn
+xgboost
+
+# Model tracking
+mlflow
+
+# Data version control
+dvc
+
+# Backend API
+fastapi
+uvicorn
+pydantic
+
+# Database
+sqlalchemy
+psycopg2-binary
+
+# Monitoring
+evidently
+prometheus-client
+
+# Testing
+pytest
+httpx
+
+# Utilities
+joblib
+python-dotenv

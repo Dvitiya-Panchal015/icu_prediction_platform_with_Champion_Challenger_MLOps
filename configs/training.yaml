@@ -1,0 +1,16 @@
+random_seed: 42
+target_column: label
+baseline:
+  name: logistic_regression
+challengers:
+  - random_forest
+  - xgboost
+primary_metric: average_precision
+report_metrics:
+  - average_precision
+  - roc_auc
+  - sensitivity
+  - precision
+  - specificity
+  - f1
+  - brier_score

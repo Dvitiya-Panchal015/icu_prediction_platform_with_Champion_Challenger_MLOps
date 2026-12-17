@@ -1,0 +1,15 @@
+# Add reviewed item-ID mappings and units; do not assume item IDs across releases.
+time_windows:
+  - 1h
+  - 6h
+aggregations:
+  - latest
+  - min
+  - max
+  - mean
+  - std
+  - slope
+missingness:
+  include_measurement_count: true
+  include_time_since_last_measurement: true
+point_in_time_only: true

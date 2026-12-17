@@ -1,0 +1,19 @@
+# Draft only: review with a qualified clinical collaborator before use.
+population:
+  age_group: adult
+  icu_stay_selection: define_and_document
+  exclude_pediatric: true
+prediction:
+  cadence: 1h
+  lookback: 6h
+  horizon: 6h
+outcome:
+  name: composite_deterioration
+  components:
+    - new_invasive_ventilation
+    - new_vasopressor_initiation
+    - death
+  requires_clinical_review: true
+splitting:
+  group_key: patient_id
+  strategy: temporal_patient_level

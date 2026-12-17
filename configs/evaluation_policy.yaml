@@ -1,0 +1,13 @@
+# Illustrative policy scaffold. Values must be clinically/research calibrated.
+policy_version: 0.1.0
+require_same_frozen_test_cohort: true
+require_patient_level_split: true
+hard_gates:
+  data_quality_pass: true
+  leakage_checks_pass: true
+  calibration_review_pass: true
+  subgroup_review_pass: true
+  operational_tests_pass: true
+approval:
+  human_approval_required: true
+promotion_action: eligible_for_review
